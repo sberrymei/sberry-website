@@ -446,6 +446,16 @@ body {
   justify-content: center;
 }
 
+[data-product="notatemate"] .product-screenshot-wrapper {
+  border: none;
+  background-color: transparent;
+  overflow: visible;
+}
+
+[data-product="notatemate"] .product-screenshot {
+  object-fit: contain;
+}
+
 .product-screenshot {
   width: 100%;
   height: 100%;
